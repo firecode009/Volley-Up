@@ -1,12 +1,18 @@
 # 🏐 Volley Up
 
-\<p align="center">
-&#x20; \<strong>Evolua no seu ritmo. Supere seus limites.\</strong>
-\</p>
+<p align="center">
+  <strong>Evolua no seu ritmo. Supere seus limites.</strong>
+</p>
 
-\<p align="center">   Um aplicativo para quem ama vôlei e quer acompanhar sua evolução! \</p>
+<p align="center">
+  Um aplicativo para quem ama vôlei e quer acompanhar sua evolução!
+</p>
 
-\<p align="center">   \<a href="[https://github.com/firecode009/Volley-Up/releases/tag/release](https://github.com/firecode009/Volley-Up/releases/tag/release)">     📲 Baixar APK   \</a>   •   \<a href="[https://github.com/firecode009](https://github.com/firecode009)">     👨‍💻 Desenvolvedor   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/firecode009/Volley-Up/releases/tag/release">📲 Baixar APK</a>
+  •
+  <a href="https://github.com/firecode009">👨‍💻 Desenvolvedor</a>
+</p>
 
 ---
 
@@ -20,8 +26,8 @@ O projeto já possui uma versão Android em formato APK, instalada e testada com
 
 ## 📱 Download
 
-\<details>
-\<summary>\<strong>⬇️ Clique para ver as informações de download\</strong>\</summary>
+<details>
+<summary><strong>⬇️ Clique para ver as informações de download</strong></summary>
 
 ### Volley Up — Android
 
@@ -38,34 +44,34 @@ O projeto já possui uma versão Android em formato APK, instalada e testada com
 5. Autorize a instalação, caso o Android solicite.
 6. Instale e abra o Volley Up!
 
-\</details>
+</details>
 
 ## ✨ Funcionalidades
 
-| Recurso             | Descrição                                                  |
-| ------------------- | ---------------------------------------------------------- |
-| 🏠 Painel inicial   | Resumo do progresso e das atividades.                      |
-| 📋 Rotina diária    | Checklist para acompanhar tarefas.                         |
-| ⚡ Desafios          | Metas pessoais que concedem XP.                            |
-| ⭐ Sistema de XP     | Ganhe experiência e avance de nível.                       |
-| 🏆 Conquistas       | Desbloqueie medalhas.                                      |
-| 📅 Calendário       | Acompanhe os dias registrados.                             |
-| 📈 Estatísticas     | Visualize seu desenvolvimento.                             |
-| 📓 Diário pessoal   | Registre experiências e aprendizados.                      |
-| ⏱️ Cronômetro       | Organize seu tempo.                                        |
-| 🔔 Lembretes        | Lembretes pelo navegador enquanto a página estiver aberta. |
-| 💾 Salvamento local | Armazene seus dados no navegador.                          |
+| Recurso | Descrição |
+|---|---|
+| 🏠 Painel inicial | Resumo do progresso e das atividades. |
+| 📋 Rotina diária | Checklist para acompanhar tarefas. |
+| ⚡ Desafios | Metas pessoais que concedem XP. |
+| ⭐ Sistema de XP | Ganhe experiência e avance de nível. |
+| 🏆 Conquistas | Desbloqueie medalhas. |
+| 📅 Calendário | Acompanhe os dias registrados. |
+| 📈 Estatísticas | Visualize seu desenvolvimento. |
+| 📓 Diário pessoal | Registre experiências e aprendizados. |
+| ⏱️ Cronômetro | Organize seu tempo. |
+| 🔔 Lembretes | Lembretes pelo navegador enquanto a página estiver aberta. |
+| 💾 Salvamento local | Armazene seus dados no navegador. |
 
 ## 🎨 Identidade visual
 
 O Volley Up possui uma identidade visual própria, com uma combinação de cores modernas e esportivas.
 
-| Cor          | Código    | Utilização              |
-| ------------ | --------- | ----------------------- |
-| Azul-marinho | `#0C1128` | Fundo principal         |
-| Laranja      | `#FF814A` | Destaques               |
-| Roxo         | `#947CFF` | Elementos secundários   |
-| Ciano        | `#65E4DC` | Indicadores e progresso |
+| Cor | Código | Utilização |
+|---|---|---|
+| Azul-marinho | `#0C1128` | Fundo principal |
+| Laranja | `#FF814A` | Destaques |
+| Roxo | `#947CFF` | Elementos secundários |
+| Ciano | `#65E4DC` | Indicadores e progresso |
 
 **Estilo:** moderno, esportivo, tecnológico e responsivo.
 
@@ -152,6 +158,7 @@ Se algum movimento causar dor, interrompa a atividade. O aplicativo não substit
 ## 👨‍💻 Desenvolvedor
 
 Desenvolvido por **firecode009**.
+Ajudante: **ChatGPT**
 
 - GitHub: [github.com/firecode009](https://github.com/firecode009)
 - Repositório: [Volley-Up](https://github.com/firecode009/Volley-Up)
@@ -168,8 +175,8 @@ Se você gostou do Volley Up:
 
 ---
 
-\<p align="center">
-&#x20; 🏐 \<strong>VOLLEY UP\</strong>
-&#x20; \<br>
-&#x20; \<em>Evolua no seu ritmo. Uma conquista de cada vez!\</em>
-\</p>
+<p align="center">
+  🏐 <strong>VOLLEY UP</strong>
+  <br>
+  <em>Evolua no seu ritmo. Uma conquista de cada vez!</em>
+</p>
